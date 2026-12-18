@@ -1,0 +1,28 @@
+{
+  "total_units": 60,
+  "present": 42,
+  "quorum_fraction": 0.5,
+  "motions": [
+    {
+      "title": "Approve 2027 budget",
+      "yes": 30,
+      "no": 8,
+      "abstain": 4,
+      "required_fraction": 0.5
+    },
+    {
+      "title": "Renovate playground",
+      "yes": 21,
+      "no": 19,
+      "abstain": 2,
+      "required_fraction": 0.5
+    },
+    {
+      "title": "Change facade color",
+      "yes": 25,
+      "no": 15,
+      "abstain": 2,
+      "required_fraction": 0.6667
+    }
+  ]
+}
